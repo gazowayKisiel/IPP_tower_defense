@@ -1,0 +1,7 @@
+[
+    [["normal", 4]],
+    [["normal", 8]],
+    [["normal", 10], ["fast", 3]],
+    [["fast", 10], ["normal", 5]],
+    [["tank", 1], ["normal", 15]]
+]
