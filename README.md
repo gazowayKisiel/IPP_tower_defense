@@ -40,3 +40,34 @@ Projekt został napisany w języku **Python 3.10+**. Do działania wymaga instal
 3. Zainstaluj wymagane pakiety wpisując komendę:
    ```bash
    pip install pygame matplotlib
+
+   🚀 Jak uruchomić grę?
+Gdy upewnisz się, że masz zainstalowane wszystkie biblioteki, po prostu uruchom główny plik skryptu z poziomu terminala:
+
+Bash
+python main.py
+Gra uruchomi się domyślnie w oknie. Możesz w dowolnym momencie wcisnąć F11, aby przejść do trybu pełnoekranowego.
+
+🎮 Skróty i Sterowanie
+Globalne:
+
+F11 - Włącz/wyłącz tryb pełnoekranowy (Fullscreen ze skalowaniem zachowującym proporcje)
+
+Lewy Przycisk Myszy (LPM) - Nawigacja po menu i interfejsie
+
+Tryb Rozgrywki:
+
+LPM na puste pole (trawę) - Zbuduj wybraną z dolnego menu wieżę (jeśli masz wystarczająco złota)
+
+LPM na zbudowaną wieżę - Przełącz priorytet celowania wieży (PIERWSZY / MAX HP / BLISKO)
+
+Edytor Map:
+
+LPM - Postaw nowy punkt ścieżki / Pomaluj kafelek przeszkodą
+
+Przytrzymanie LPM na punkcie ścieżki - Przesuń istniejący punkt w inne miejsce
+
+Prawy Przycisk Myszy (PPM) na punkt ścieżki - Usuń wybrany punkt ze ścieżki
+
+👨‍💻 Autor
+Mateusz Kłusek
